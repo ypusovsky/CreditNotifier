@@ -1,0 +1,18 @@
+@CreditNotifier.Api_HostAddress = http://localhost:5088
+
+POST {{CreditNotifier.Api_HostAddress}}/messages
+Content-Type: application/json
+
+{
+  "creditNumber": "VC-1001",
+  "template": "Reminder",
+  "language": "En"
+}
+
+###
+
+GET {{CreditNotifier.Api_HostAddress}}/messages?creditNumber=VC-1001&page=1&pageSize=10
+
+###
+
+GET {{CreditNotifier.Api_HostAddress}}/messages?creditNumber=VC-404&page=1

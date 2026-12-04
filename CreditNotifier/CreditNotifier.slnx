@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="CreditNotifier.Api/CreditNotifier.Api.csproj" />
+  <Project Path="CreditNotifier.Application/CreditNotifier.Application.csproj" />
+  <Project Path="CreditNotifier.Domain/CreditNotifier.Domain.csproj" />
+  <Project Path="CreditNotifier.Infrastucture/CreditNotifier.Infrastucture.csproj" />
+  <Project Path="CreditNotifier.Tests/CreditNotifier.Tests.csproj" />
+</Solution>
